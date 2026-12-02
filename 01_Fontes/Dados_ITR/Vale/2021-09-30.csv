@@ -1,0 +1,309 @@
+﻿CD_CVM;DENOM_CIA;DT_REFER;VERSAO;GRUPO_DFP;MOEDA;ESCALA_MOEDA;DT_INI_EXERC;DT_FIM_EXERC;CD_CONTA;DS_CONTA;VL_CONTA
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1;Ativo Total;472574403.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01;Ativo Circulante;108736098.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.01;Caixa e Equivalentes de Caixa;59057151.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02;Aplicações Financeiras;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02.01.01;Títulos para Negociação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.03;Contas a Receber;4747199.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.03.01;Clientes;4747199.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.03.02;Outras Contas a Receber;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.04;Estoques;27658703.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.05;Ativos Biológicos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.06;Tributos a Recuperar;4483893.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.06.01;Tributos Correntes a Recuperar;4483893.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.07;Despesas Antecipadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08;Outros Ativos Circulantes;12789152.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.01;Ativos Não-Correntes a Venda;326000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.03;Outros;12463152.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.03.01;Instrumentos financeiros derivativos;790334.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.03.02;Aplicações financeiras de curto prazo;2833910.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.01.08.03.03;Outros;8838908.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02;Ativo Não Circulante;363838305.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01;Ativo Realizável a Longo Prazo;80445356.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.04;Contas a Receber;306125.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.04.01;Clientes;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.04.02;Outras Contas a Receber;306125.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.05;Estoques;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.06;Ativos Biológicos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.07;Tributos Diferidos;62019914.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;62019914.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.08;Despesas Antecipadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.09.01;Créditos com Coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.09.03;Créditos com Controladores;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10;Outros Ativos Não Circulantes;18119317.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.03;Instrumentos financeiros derivativos;190862.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.04;Outros;4096455.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.05;Tributos a Recuperar;7188000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.01.10.06;Depósitos judiciais;6644000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02;Investimentos;11418386.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02.01;Participações Societárias;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02.01.01;Participações em Coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02.01.04;Participações em Controladas em Conjunto;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02.01.05;Outros Investimentos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.02.02;Propriedades para Investimento;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.03;Imobilizado;223491677.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.03.01;Imobilizado em Operação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.03.02;Direito de Uso em Arrendamento;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.03.03;Imobilizado em Andamento;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.04;Intangível;48482886.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.04.01;Intangíveis;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.04.01.01;Contrato de Concessão;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Ativo;REAL;MIL;;2021-09-30;1.02.04.02;Goodwill;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2;Passivo Total;472574403.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01;Passivo Circulante;87442212.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.01;Obrigações Sociais e Trabalhistas;3968469.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.01.01;Obrigações Sociais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.01.02;Obrigações Trabalhistas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.02;Fornecedores;22282245.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.02.01;Fornecedores Nacionais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.02.02;Fornecedores Estrangeiros;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.03;Obrigações Fiscais;15905843.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.03.01;Obrigações Fiscais Federais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.03.01.01;Imposto de Renda e Contribuição Social a Pagar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.03.02;Obrigações Fiscais Estaduais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.03.03;Obrigações Fiscais Municipais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04;Empréstimos e Financiamentos;7317973.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04.01;Empréstimos e Financiamentos;6492167.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04.01.01;Em Moeda Nacional;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04.01.02;Em Moeda Estrangeira;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04.02;Debêntures;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.04.03;Financiamento por Arrendamento;825806.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05;Outras Obrigações;2729417.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.01;Passivos com Partes Relacionadas;720623.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.01.01;Débitos com Coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.01.03;Débitos com Controladores;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.01.04;Débitos com Outras Partes Relacionadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02;Outros;2008794.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02.01;Dividendos e JCP a Pagar;192657.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02.02;Dividendo Mínimo Obrigatório a Pagar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02.03;Obrigações por Pagamentos Baseados em Ações;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02.04;Instrumentos financeiros derivativos;1816137.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.05.02.05;Outros;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06;Provisões;35169265.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.01;Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.01.01;Provisões Fiscais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.01.02;Provisões Previdenciárias e Trabalhistas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.01.03;Provisões para Benefícios a Empregados;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.01.04;Provisões Cíveis;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02;Outras Provisões;35169265.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.01;Provisões para Garantias;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.02;Provisões para Reestruturação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.03;Provisões para Passivos Ambientais e de Desativação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.04;Descaracterização de barragens;2367343.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.05;Passivos relacionados a Brumadinho;12708996.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.06;Obrigações ambientais;396131.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.07;Obrigações para desmobilização de ativos;446467.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.08;Obrigações com benefícios de aposentadoria;562943.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.09;Contratos onerosos;201187.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.10;Passivos relacionados a participação em coligadas e joint ventures;8436638.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.06.02.11;Outras provisões;10049560.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.07;Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;69000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.07.01;Passivos sobre Ativos Não-Correntes a Venda;69000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.01.07.02;Passivos sobre Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02;Passivo Não Circulante;199664424.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01;Empréstimos e Financiamentos;66577704.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01.01;Empréstimos e Financiamentos;58514912.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01.01.01;Em Moeda Nacional;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01.01.02;Em Moeda Estrangeira;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01.02;Debêntures;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.01.03;Financiamento por Arrendamento;8062792.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02;Outras Obrigações;3687179.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.01;Passivos com Partes Relacionadas;258882.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.01.01;Débitos com Coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.01.03;Débitos com Controladores;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.01.04;Débitos com Outras Partes Relacionadas;258882.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.02;Outros;3428297.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.02.01;Obrigações por Pagamentos Baseados em Ações;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.02.02;Adiantamento para Futuro Aumento de Capital;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.02.02.03;Instrumentos financeiros derivativos;3428297.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.03;Tributos Diferidos;10485892.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.03.01;Imposto de Renda e Contribuição Social Diferidos;10485892.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04;Provisões;118913649.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.01;Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;11313673.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.01.01;Provisões Fiscais;11313673.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.01.02;Provisões Previdenciárias e Trabalhistas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.01.03;Provisões para Benefícios a Empregados;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.01.04;Provisões Cíveis;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02;Outras Provisões;107599976.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.01;Provisões para Garantias;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.02;Provisões para Reestruturação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.03;Provisões para Passivos Ambientais e de Desativação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.04;Passivos relacionados a Brumadinho;10987812.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.05;Descaracterização de barragens;7732127.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.06;Obrigações ambientais;951539.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.07;Obrigações para desmobilização de ativos;19525433.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.08;Obrigações com benefícios de aposentadoria;8925504.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.09;Contratos onerosos;4598987.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.10;Passivos relacionados a participação em coligadas e joint ventures;3885432.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.11;provisões para processos judiciais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.12;Debentures participativas;22451741.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.13;Garantias financeiras;2926158.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.14;Transações de streaming;10531798.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.04.02.15;Outras provisões;15083445.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.05;Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.05.01;Passivos sobre Ativos Não-Correntes a Venda;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.05.02;Passivos sobre Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.06;Lucros e Receitas a Apropriar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.06.01;Lucros a Apropriar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.06.02;Receitas a Apropriar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.02.06.03;Subvenções de Investimento a Apropriar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03;Patrimônio Líquido Consolidado;185467767.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.01;Capital Social Realizado;77300000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02;Reservas de Capital;-21695432.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.01;Ágio na Emissão de Ações;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.02;Reserva Especial de Ágio na Incorporação;3634570.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.03;Alienação de Bônus de Subscrição;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.04;Opções Outorgadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.05;Ações em Tesouraria;-25330002.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.02.06;Adiantamento para Futuro Aumento de Capital;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.03;Reservas de Reavaliação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04;Reservas de Lucros;13662566.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.01;Reserva Legal;8011592.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.02;Reserva Estatutária;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.03;Reserva para Contingências;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.04;Reserva de Lucros a Realizar;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.05;Reserva de Retenção de Lucros;2224881.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.06;Reserva Especial para Dividendos Não Distribuídos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.07;Reserva de Incentivos Fiscais;3426093.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.08;Dividendo Adicional Proposto;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.09;Ações em Tesouraria;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.04.10;Reserva para remuneração em ações;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.05;Lucros/Prejuízos Acumulados;40681207.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.06;Ajustes de Avaliação Patrimonial;172055.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.07;Ajustes Acumulados de Conversão;76104443.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.08;Outros Resultados Abrangentes;-4928551.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Balanço Patrimonial Passivo;REAL;MIL;;2021-09-30;2.03.09;Participação dos Acionistas Não Controladores;4171479.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.01;Receita de Venda de Bens e/ou Serviços;223408721.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.01;Receita de Venda de Bens e/ou Serviços;66260715.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.02;Custo dos Bens e/ou Serviços Vendidos;-86505390.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.02;Custo dos Bens e/ou Serviços Vendidos;-30533593.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.03;Resultado Bruto;136903331.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.03;Resultado Bruto;35727121.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04;Despesas/Receitas Operacionais;-27001700.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04;Despesas/Receitas Operacionais;-15128875.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.01;Despesas com Vendas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.01;Despesas com Vendas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.02;Despesas Gerais e Administrativas;-1889167.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.02;Despesas Gerais e Administrativas;-602879.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.03;Perdas pela Não Recuperabilidade de Ativos;-15699676.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.03;Perdas pela Não Recuperabilidade de Ativos;-12621408.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.03.01;Perdas pela não recuperabilidade de ativos;-15699676.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.03.01;Perdas pela não recuperabilidade de ativos;-12621408.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.03.02;Resultado de alienação/baixa de participação JV/coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.03.02;Resultado de alienação/baixa de participação JV/coligadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.04;Outras Receitas Operacionais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.04;Outras Receitas Operacionais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.05;Outras Despesas Operacionais;-7725162.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.05;Outras Despesas Operacionais;-2574807.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.05.01;Evento Brumadinho;-2437314.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.05.01;Evento Brumadinho;-847027.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.05.02;Outras despesas operacionais;-5287848.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.05.02;Outras despesas operacionais;-1727779.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.04.06;Resultado de Equivalência Patrimonial;-1687693.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.04.06;Resultado de Equivalência Patrimonial;670218.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.05;Resultado Antes do Resultado Financeiro e dos Tributos;109901630.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.05;Resultado Antes do Resultado Financeiro e dos Tributos;20598246.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.06;Resultado Financeiro;-253891.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.06;Resultado Financeiro;-1938626.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.06.01;Receitas Financeiras;1331206.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.06.01;Receitas Financeiras;475330.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.06.02;Despesas Financeiras;-1585098.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.06.02;Despesas Financeiras;-2413957.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.07;Resultado Antes dos Tributos sobre o Lucro;109647739.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.07;Resultado Antes dos Tributos sobre o Lucro;18659619.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.08;Imposto de Renda e Contribuição Social sobre o Lucro;-19052692.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.08;Imposto de Renda e Contribuição Social sobre o Lucro;1914562.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.08.01;Corrente;-27408957.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.08.01;Corrente;-12867366.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.08.02;Diferido;8356265.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.08.02;Diferido;14781928.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.09;Resultado Líquido das Operações Continuadas;90595046.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.09;Resultado Líquido das Operações Continuadas;20574181.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.10;Resultado Líquido de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.10;Resultado Líquido de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.10.01;Lucro/Prejuízo Líquido das Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.10.01;Lucro/Prejuízo Líquido das Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.10.02;Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.10.02;Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.11;Lucro/Prejuízo Consolidado do Período;90595046.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.11;Lucro/Prejuízo Consolidado do Período;20574181.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.11.01;Atribuído a Sócios da Empresa Controladora;90862190.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.11.01;Atribuído a Sócios da Empresa Controladora;20203246.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.11.02;Atribuído a Sócios Não Controladores;-267143.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.11.02;Atribuído a Sócios Não Controladores;370934.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99;Lucro por Ação - (Reais / Ação);0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99;Lucro por Ação - (Reais / Ação);0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.01;Lucro Básico por Ação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.01;Lucro Básico por Ação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.01.01;PNA;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.01.01;PNA;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.01.02;ON;17.9400000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.01.02;ON;3.9800000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.02;Lucro Diluído por Ação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.02;Lucro Diluído por Ação;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.02.01;PNA;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.02.01;PNA;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-01-01;2021-09-30;3.99.02.02;ON;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Resultado;REAL;MIL;2021-07-01;2021-09-30;3.99.02.02;ON;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01;Caixa Líquido Atividades Operacionais;126282457.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01;Caixa Gerado nas Operações;139435080.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.01;Lucro liquido antes dos tributos sobre o lucro;109648000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.02;Resultado de equivalencia patrimonial;1688000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.03;Resultado na mensuração ou venda de ativos não circulantes;15700000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.04;Provisões relacionadas ao evento Brumadinho;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.05;Resultado na alienação de bens do imobilizado e intangível;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.06;Depreciação, amortização e exaustão;12146080.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.01.07;Resultado financeiro, líquido;253000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02;Variações nos Ativos e Passivos;10098643.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.01;Contas a receber;22351254.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.02;Estoques;-4952295.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.03;Contas a pagar a fornecedores e empreiteiros;1968751.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.04;Salários e encargos sociais;-885653.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.05;Outros tributos ativos e passivos, líquidos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.06;Receita diferida - Fluxo de cobalto;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.07;Outros ativos e passivos, líquidos;-4973838.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.08;Pagamentos relacionados a Brumadinho;-3409576.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.02.09;Descaracterização de barragens;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03;Outros;-23251266.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.01;Dividendos e juros sobre capital próprio recebidos de controladas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.02;Juros de empréstimos e financiamentos recebidos (pagos) com parte relacionadas, líquidos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.03;Juros de empréstimos e financiamentos pagos;-3203668.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.04;Derivativos recebidos (pagos), líquidos;-674071.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.05;Remunerações pagas às debentures participativas;-1073000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.06;Tributos sobre o lucro;-18300527.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.07;Tributos sobre o lucro - Programa de refinanciamento;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.01.03.08;Operações descontinuadas;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02;Caixa Líquido Atividades de Investimento;-33141277.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.01;Contas bancárias bloqueadas e depositos judiciais;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.02;Adições em investimentos;-236735.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.03;Aquisições de subsidiárias;-11800000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.04;Adições ao Imobilizado e investimentos;-18099133.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.05;Recursos Provenientes na Alienação de Ativos;-3134000.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.06;Investimentos a curto prazo;833970.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.07;Dividendos/JCP Recebidos;254030.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.08;Outras das atividades de investimentos;-959409.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.02.09;Aplicações em fundos de investimentos;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03;Caixa Líquido Atividades de Financiamento;-106152971.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.01;Empréstimos e Financiamentos - Adições;1632947.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.02;Empréstimos e Financiamentos - Baixas;-8506494.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.03;Transações com Acionistas Não Controladores;0.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.04;Pagamentos de arrendamento;-859959.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.05;Dividendos/JCP Pagos a Acionistas;-73158646.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.03.06;Recompra de ações;-25260819.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.04;Variação Cambial s/ Caixa e Equivalentes;1983376.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.05;Aumento (Redução) de Caixa e Equivalentes;-11028415.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.05.01;Saldo Inicial de Caixa e Equivalentes;70085566.0000000000
+004170;VALE S.A.;2021-09-30;1;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;2021-01-01;2021-09-30;6.05.02;Saldo Final de Caixa e Equivalentes;59057151.0000000000

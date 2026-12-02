@@ -1,0 +1,1 @@
+Os arquivos HTML são registros da B3, consultados pelo código CVM da companhia. Identificam as ITRs de 30/09/2021 da Bradespar (18724, documento 109732) e de 30/09/2025 da CSN Mineração (25585, documento 152663). As cópias em PDF dessas duas ITRs foram obtidas no Valor e no FinancialFilings, respectivamente. Os dados das demonstrações constam também nas tabelas em Dados_ITR.
